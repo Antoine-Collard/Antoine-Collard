@@ -19,7 +19,7 @@ Applications métier et SaaS, de la base de données au déploiement. Freelance 
 
 ## Français
 
-Je prends en **sous-traitance, en marque blanche**, les projets Laravel et Vue des freelances et des agences débordés : vous gardez le client, je livre en pull request testée, avec un point écrit chaque jour. 250 € par jour. Détails sur **[antoine-collard.fr](https://antoine-collard.fr)**.
+Je prends en **sous-traitance, en marque blanche**, les projets Laravel et Vue des freelances et des agences débordés : vous gardez le client, je livre en pull request testée, avec un point écrit chaque jour. 300 € par jour. Détails sur **[antoine-collard.fr](https://antoine-collard.fr)**.
 
 ### Ce que j'ai livré
 
