@@ -1,49 +1,17 @@
 <div align="center">
 
-# Hi, I'm Antoine 👋
+# Antoine Collard
 
-**Web developer from France, now building in Rust.**<br>
-Founder of **[Bien Connu](https://bienconnu.fr)** · Author of **[facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust)**
+**Développeur Laravel / Vue.js freelance · 100 % à distance**<br>
+Applications métier et SaaS, de la base de données au déploiement. Freelance depuis 2023.
 
-[![Bien Connu](https://img.shields.io/badge/Bien_Connu-bienconnu.fr-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bienconnu.fr)
+[![Site](https://img.shields.io/badge/antoine--collard.fr-sous--traitance_Laravel_%2F_Vue-16181d?style=for-the-badge)](https://antoine-collard.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-collard--antoine-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/collard-antoine)
 [![dev.to](https://img.shields.io/badge/dev.to-antoinecollard-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/antoinecollard)
-[![crates.io](https://img.shields.io/crates/v/facturx-laravel-rust?style=for-the-badge&logo=rust&label=facturx-laravel-rust&color=dea584)](https://crates.io/crates/facturx-laravel-rust)
 
-<a href="#english"><img src="https://img.shields.io/badge/English-0d1117?style=flat-square&logo=googletranslate&logoColor=white" alt="English"></a>
-<a href="#francais"><img src="https://img.shields.io/badge/Français-0d1117?style=flat-square&logo=googletranslate&logoColor=white" alt="Français"></a>
+<a href="#francais">Français</a> · <a href="#english">English</a>
 
 </div>
-
----
-
-<a id="english"></a>
-
-## English
-
-I build products end to end: the database, the backend, the interface, and the campaign that brings the first customers. I spent years in PHP and Laravel, and I now write Rust where correctness matters.
-
-### What I'm working on
-
-| Project | What it is |
-|---|---|
-| 🏠 **[Bien Connu](https://bienconnu.fr)** | My company. It brings French real-estate agents sellers from their own area: ads that lead owners to the agent's estimation page, and an SMS for every request. Built with Laravel. |
-| 🧾 **[facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust)** | French e-invoicing for [Laravel Rust](https://laravel.com/rust). It issues Factur-X PDF/A-3 invoices and checks them against EN 16931 and the official French rules of the FNFE-MPE. Every test invoice passes Mustang, veraPDF and the French schematron in CI, with zero findings. |
-| 🦀 **Open source** | Contributor to [`en16931`](https://github.com/hupe1980/en16931), the Rust model of the European e-invoice. [#29](https://github.com/hupe1980/en16931/pull/29) was merged: a Factur-X invoice now names every deposit invoice it deducts. |
-
-### Writing
-
-- [Émettre des factures Factur-X conformes à la réforme française avec Laravel Rust](https://dev.to/antoinecollard/emettre-des-factures-factur-x-conformes-a-la-reforme-francaise-avec-laravel-rust-65f) (in French, on dev.to)
-
-### Stack
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-<p align="right"><a href="#francais">Version française ↓</a></p>
 
 ---
 
@@ -51,18 +19,47 @@ I build products end to end: the database, the backend, the interface, and the c
 
 ## Français
 
-Je construis des produits de bout en bout : la base de données, le backend, l'interface, et la campagne qui amène les premiers clients. J'ai passé des années sur PHP et Laravel, et j'écris maintenant du Rust là où la justesse compte.
+Je prends en **sous-traitance, en marque blanche**, les projets Laravel et Vue des freelances et des agences débordés : vous gardez le client, je livre en pull request testée, avec un point écrit chaque jour. 250 € par jour. Détails sur **[antoine-collard.fr](https://antoine-collard.fr)**.
 
-### Sur quoi je travaille
+### Ce que j'ai livré
 
 | Projet | Ce que c'est |
 |---|---|
-| 🏠 **[Bien Connu](https://bienconnu.fr)** | Ma société. Elle apporte aux agents immobiliers des vendeurs de leur secteur : de la publicité qui mène les propriétaires vers la page d'estimation de l'agent, et un SMS à chaque demande. Construit avec Laravel. |
-| 🧾 **[facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust)** | La facturation électronique française pour [Laravel Rust](https://laravel.com/rust). Il émet des factures Factur-X PDF/A-3 et les vérifie selon EN 16931 et les règles officielles de la FNFE-MPE. Chaque facture de test passe Mustang, veraPDF et le schématron français en CI, sans aucune remarque. |
-| 🦀 **Open source** | Contributeur à [`en16931`](https://github.com/hupe1980/en16931), le modèle Rust de la facture électronique européenne. La [#29](https://github.com/hupe1980/en16931/pull/29) a été fusionnée : une facture Factur-X nomme désormais tous les acomptes qu'elle reprend. |
+| **Application de maintenance ferroviaire** | Référent logiciel unique pendant 2 ans et 9 mois. Quatre développeurs n'avaient pas abouti en six mois : j'ai livré la première version en deux semaines, puis migré de Spring Boot vers Laravel et tenu les déploiements, les tests et la maintenance. Code privé (client). |
+| **[LoyerPlus](https://loyerplus.fr)** | Mon SaaS de gestion locative pour propriétaires bailleurs, en production : extraction des baux, révision des loyers, documents PDF, paiements. Laravel, Vue.js, Larastan, CI. |
+| **[laravel-irl](https://github.com/Antoine-Collard/laravel-irl)** | Paquet Laravel open source tiré de LoyerPlus : indices IRL officiels de l'INSEE, loyer révisé au centime près sans un seul flottant, règles légales qui bloquent une révision. Pest, Larastan niveau max, CI sur PHP 8.2 à 8.5. |
+| **[facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust)** | Facture électronique Factur-X pour [Laravel Rust](https://laravel.com/rust), vérifiée selon EN 16931 et les règles françaises de la FNFE-MPE : chaque facture de test passe Mustang, veraPDF et le schématron français en CI. |
+| **Contribution** | [`en16931`](https://github.com/hupe1980/en16931), le modèle Rust de la facture électronique européenne : la [#29](https://github.com/hupe1980/en16931/pull/29) a été fusionnée. |
 
-### Articles
+### Comment je travaille
 
-- [Émettre des factures Factur-X conformes à la réforme française avec Laravel Rust](https://dev.to/antoinecollard/emettre-des-factures-factur-x-conformes-a-la-reforme-francaise-avec-laravel-rust-65f) (dev.to)
+- Une branche et une pull request par tâche, avec ce qui change, pourquoi et comment tester.
+- Tests (Pest, PHPUnit, Vitest), PHPStan / Larastan et Pint sur tout ce que je livre.
+- J'écris avec l'IA pour aller vite, et je relis et teste chaque ligne avant de la livrer.
 
-<p align="right"><a href="#english">English version ↑</a></p>
+### Stack
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Inertia](https://img.shields.io/badge/Inertia-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java_/_Spring_Boot-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+---
+
+<a id="english"></a>
+
+## English
+
+Freelance Laravel and Vue.js developer based in France, working 100% remote since 2023. I build and maintain business applications and SaaS end to end, and I take **white-label work** from freelancers and agencies who have more projects than time: you keep the client, I deliver tested pull requests.
+
+- **Rail maintenance application**: sole software lead for 2 years and 9 months; shipped the first version in two weeks after a four-developer team had spent six months on it.
+- **[LoyerPlus](https://loyerplus.fr)**: my rent management SaaS for French landlords, in production.
+- **[laravel-irl](https://github.com/Antoine-Collard/laravel-irl)**: French rent revision for Laravel, official INSEE indices, integer-exact amounts, Larastan level max.
+- **[facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust)**: EN 16931 compliant Factur-X invoices for Laravel Rust.
+
+More on **[antoine-collard.fr](https://antoine-collard.fr)**.
